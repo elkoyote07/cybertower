@@ -41,8 +41,54 @@ accede a aparatos conectados en distintos segmentos.
 - **Acciones** sobre un nodo: explorar, escalar privilegios, extraer datos, controlar el
   dispositivo, saltar a un nodo vecino.
 
-Cómo se representa visualmente y cómo se juega (en tiempo real, por turnos, como puzle…)
-está abierto (ver P-11, jugabilidad de la dimensión virtual).
+El hackeo sigue los pasos de uno real, algo simplificado (D-34, combate virtual
+realista), y las acciones más lentas o complejas, como crackear, se resuelven con
+minijuegos (D-36, minijuegos). Detalle en
+[`07-combate-y-minijuegos.md`](07-combate-y-minijuegos.md).
+
+### Comandos reales e IA asistente
+
+**[Base]** Los comandos y herramientas de la dimensión virtual son **reales** (los de
+pentesting de verdad: escaneo, enumeración, explotación, escalada). Para que el jugador
+no tenga que saber de pentesting, el personaje lleva una **IA asistente** que se los
+facilita (D-14, comandos reales).
+
+Cómo se ve la terminal en primera persona, y cuánto teclea el jugador frente a cuánto
+hace la IA asistente, está abierto en P-11 (interfaz de la dimensión virtual).
+
+**[Propuesta]** Varios niveles de ayuda, para que tanto un jugador novato como uno que
+sepa de pentesting disfruten:
+
+| Nivel | Qué hace el jugador | Qué hace la IA asistente |
+|---|---|---|
+| Guiado | Elige una intención («buscar puertos abiertos») | Escribe y ejecuta el comando real, y lo muestra |
+| Asistido | Escribe el comando | Autocompleta y corrige |
+| Manual | Lo escribe todo | Nada; quizá con un premio por hacerlo sin ayuda |
+
+Al ser comandos reales, el juego sólo necesita **simular su salida** de forma creíble a
+partir del estado de la red generada; no se ejecuta nada de verdad en la máquina del
+jugador.
+
+**[Propuesta]** La IA asistente encaja con la sátira (D-11, sátira corporativa): hacer
+pentesting sin entender lo que se lanza es justo lo que el juego critica. Puede que la IA
+asistente tenga sus límites, o sus propios comentarios.
+
+### Contactos de la dark web
+
+**[Base]** Se puede pagar a contactos de la dark web para que te consigan accesos o te
+ayuden a escribir comandos. Los que te ayudan con comandos se burlan de que necesites
+ayuda para lo básico del pentesting y te llaman «script kiddie» o «wilson» (D-15,
+contactos de la dark web).
+
+Con qué se pagan (datos o monero) y si son de la run o permanentes está abierto en P-18
+(funcionamiento de los contactos).
+
+**[Propuesta]** Dos tipos de contacto:
+
+| Tipo | Qué hace | Ejemplo |
+|---|---|---|
+| Proveedor | Vende accesos: credenciales, una tarjeta, una vulnerabilidad ya encontrada | «Te paso la contraseña del wifi de la planta 30. No preguntes.» |
+| Mentor borde | Te escribe o te explica el comando que no sabes hacer, y se ríe de ti | «¿En serio necesitas que te escriba un nmap, wilson?» |
 
 **[Propuesta]** ¿Qué pasa con el cuerpo físico mientras se está conectado? Si queda
 expuesto, conectarse es en sí una decisión de riesgo (pilar 3, el reloj y el cazador).
