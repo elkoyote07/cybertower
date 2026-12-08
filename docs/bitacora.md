@@ -3,6 +3,30 @@
 Qué se ha hecho, cuándo y por qué. Las entradas más recientes van arriba. Una entrada por
 sesión de trabajo relevante; los detalles van en los commits y en los issues.
 
+## 2026-12-08 · Séptima ronda: partida y stats
+
+- D-42 (stats por partida): el personaje tiene stats al azar en cada partida, y una
+  partida contiene varias runs.
+- Abiertas P-26 (stats del personaje) y P-27 (límites de la partida).
+
+## 2026-12-08 · Sexta ronda: arresto siempre y secuelas
+
+- Aceptadas las propuestas sobre violencia y secuelas (D-39, añadidos aceptados).
+- D-40 (arresto siempre): perder por tiempo o por captura acaba en arresto, y en cárcel
+  si hubo violencia. Cierra P-16 (tiempo frente a arresto).
+- D-41 (duración por tipo): cada secuela dura según su tipo; las cifras siguen abiertas
+  en P-25 (duración de las secuelas).
+- Sigue abierta P-15 (mecánicas de la violencia).
+
+## 2026-12-08 · Quinta ronda: violencia y cárcel
+
+- Registradas D-37 (violencia permitida) y D-38 (cárcel y secuelas: si pierdes tras usar
+  la violencia, te encarcelan y arrastras un *debuff* al azar a la siguiente run). El
+  lore del arresto sin violencia queda fijado: liberado por falta de pruebas, bienes
+  requisados.
+- P-15 pasa a ser qué cuenta como violencia y cómo se juega; P-16 (tiempo frente a
+  arresto) amplía su duda a la cárcel; abierta P-25 (duración de las secuelas).
+
 ## 2026-12-08 · Cuarta ronda: combate y minijuegos
 
 - Registradas D-34 (combate virtual realista), D-35 (combate físico por engaño) y D-36

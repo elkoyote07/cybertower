@@ -30,8 +30,8 @@ los minijuegos ahorran lo tedioso.
 
 ## Combate físico
 
-**[Base]** Se basa **principalmente en el engaño** (D-35, combate físico por engaño). El
-hacker no pelea: engaña, distrae, se hace pasar por otro y se esconde.
+**[Base]** Se basa **principalmente en el engaño** (D-35, combate físico por engaño): el
+hacker engaña, distrae, se hace pasar por otro y se esconde.
 
 **[Propuesta]** Herramientas del engaño, que enlazan con la ingeniería social de
 [`06-npc.md`](06-npc.md):
@@ -42,8 +42,23 @@ hacker no pelea: engaña, distrae, se hace pasar por otro y se esconde.
 - **Aprovechar la rutina**: pasar mientras todos están en la reunión o comiendo.
 - **Esconderse**: en el baño, en el office, detrás de la planta de plástico.
 
-Si hay algún tipo de violencia física, aunque sea mínima, queda como pregunta (P-15,
-violencia física).
+### Violencia física
+
+**[Base]** El jugador **puede usar la violencia física** (D-37, violencia permitida).
+Tiene un precio: si ha usado la violencia y pierde la run, no sólo lo arrestan, sino que
+**lo encarcelan**, y empieza la siguiente run con una secuela (D-38, cárcel y secuelas).
+Detalle en [`02-run-y-progresion.md`](02-run-y-progresion.md#arresto-y-cárcel).
+
+**[Base]** (D-39, añadidos aceptados):
+
+- La violencia es la opción **rápida y ruidosa**: resuelve el momento, pero un NPC
+  agredido o que lo vea da la alarma casi seguro, sea cual sea su estado de ánimo
+  (D-18, estados de ánimo).
+- Se le aplica la misma sátira que al resto: el hacker no es un luchador y se nota.
+
+**Las mecánicas de la violencia están por definir** (P-15, mecánicas de la violencia):
+qué cuenta como violencia (un empujón, dejar a alguien inconsciente) y cómo se juega el
+cuerpo a cuerpo en primera persona.
 
 ## Minijuegos
 

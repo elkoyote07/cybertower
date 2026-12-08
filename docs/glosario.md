@@ -5,7 +5,9 @@ Si introduces un término nuevo, añádelo aquí.
 
 | Término | Significado |
 |---|---|
-| **Run** | Una partida completa, desde que el jugador entra en el edificio hasta que acaba (por tiempo, por arresto o por victoria). Todo lo que no sea monero se pierde al terminar |
+| **Partida** | Serie de varias runs con un mismo personaje, cuyos stats se generan al azar al empezarla |
+| **Run** | Un intento dentro de la partida, desde que el jugador entra en el edificio hasta que acaba (por tiempo, por arresto o por victoria). Todo lo que no sea monero se pierde al terminar |
+| **Stats** | Atributos del personaje (por ejemplo técnica, labia, sigilo), al azar en cada partida |
 | **Datos** | Recurso de la run. Se extrae de dispositivos, documentos y personas, y se vende en el mercado negro |
 | **Mercado negro** | Donde se venden datos y se compran mejoras durante la run |
 | **Monero** | Recurso persistente. Se conserva entre runs y compra mejoras permanentes |
@@ -34,7 +36,9 @@ Si introduces un término nuevo, añádelo aquí.
 | **Familiaridad** | Lo que la IA de seguridad sabe de una táctica del jugador por haberla visto en runs anteriores (propuesta) |
 | **IA de defensa** (o **IA de seguridad**) | El antagonista: el sistema de seguridad del edificio que caza al jugador. El único personaje serio del juego |
 | **IA asistente** | La IA que lleva el personaje y le ayuda a escribir los comandos reales de la dimensión virtual. No confundir con la IA de defensa |
-| **Arresto** | Fin de la run porque te atrapa la IA de defensa. Pierdes todo lo de la run salvo el monero |
+| **Arresto** | Fin de toda run perdida, por tiempo o por captura. Te liberan por falta de pruebas, pero te requisan todo lo de la run salvo el monero |
+| **Cárcel** | Arresto tras haber usado la violencia física. Además de perderlo todo salvo el monero, empiezas la siguiente run con una secuela |
+| **Secuela** | Efecto negativo (*debuff*) al azar tras la cárcel: adicción, falta de confianza, lesión… |
 | **Contacto** | Personaje de la dark web al que se paga por accesos o por ayuda con comandos |
 | **Script kiddie / wilson** | Lo que te llaman los contactos cuando te ayudan con comandos básicos |
 | **Sala de descanso** | Sala de café de cada planta (las «restrooms»). Se toma café y se cruzan NPC |

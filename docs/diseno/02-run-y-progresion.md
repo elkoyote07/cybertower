@@ -4,6 +4,48 @@
 > original y está decidido. **[Propuesta]** marca ideas para discutir; no se implementan
 > sin pasar a [`decisiones.md`](../decisiones.md).
 
+## Partida y run
+
+**[Base]** Una **partida** contiene **varias runs** (D-42, stats por partida). La run es
+el intento dentro del edificio; la partida es la serie de runs con un mismo personaje.
+
+Cuándo empieza y termina una partida, y qué persiste dentro de ella y entre partidas
+(monero, aprendizaje de la IA, secuelas), está abierto en P-27 (límites de la partida).
+
+**[Propuesta]** Un reparto para discutir:
+
+| Qué | Dura | Motivo |
+|---|---|---|
+| Datos, mejoras de run | Una run | D-2 (datos por run) |
+| Stats del personaje | Una partida | D-42 (stats por partida) |
+| Secuelas | Según su tipo, dentro de la partida | D-41 (duración por tipo) |
+| Monero y mejoras permanentes | Entre runs; ¿también entre partidas? | D-3 (monero persistente) |
+| Aprendizaje de la IA | ¿Por partida o para siempre? | D-28 (IA que aprende) |
+
+Y una partida podría terminar al ganar (ver «Cómo se gana» y P-21, qué pasa al ganar).
+
+## Stats del personaje
+
+**[Base]** El personaje tiene una serie de **stats**, que se generan **al azar al empezar
+cada partida** (D-42, stats por partida). Cada partida se juega con un hacker distinto.
+
+Qué stats hay y en qué influyen está abierto en P-26 (stats del personaje).
+
+**[Propuesta]** Stats iniciales, pensados para que cada uno favorezca una forma de jugar
+y para que las secuelas de la cárcel (D-38, cárcel y secuelas) tengan sobre qué actuar:
+
+| Stat | Influye en | Secuela que lo baja |
+|---|---|---|
+| **Técnica** | Dificultad de los minijuegos, ayuda que necesita de la IA asistente | — |
+| **Labia** | Engaño e ingeniería social | Falta de confianza |
+| **Sigilo** | Ruido al moverse y al hackear; tiempo que tardan en verte | Paranoia |
+| **Forma física** | Velocidad, violencia física, huir | Lesión física |
+| **Aguante** | Cuánto rinde el café, cuánto aguantas sin la sustancia | Adicción, insomnio |
+
+Con stats al azar, el pilar 4 (cada run es distinta) se extiende a la partida: un hacker
+con mucha labia y poca técnica juega a base de ingeniería social y contactos; uno con
+mucha técnica y poca labia, desde la red.
+
 ## Bucle de una run
 
 **[Base]**
@@ -13,11 +55,11 @@
 2. Explora pisos en las dos dimensiones y obtiene **datos**.
 3. Vende los datos en el **mercado negro** y compra mejoras para esa run.
 4. Sube pisos: cuanto más alto, proyectos más complejos y más datos.
-5. La run termina al **agotarse el tiempo** o al **ser atrapado** por la IA de
-   seguridad. No hay salida voluntaria (D-25, fin de run).
-6. Si te atrapan, te **arrestan**: pierdes todo lo de la run salvo el **monero**
-   acumulado. Qué se conserva al agotarse el tiempo está abierto en P-16 (tiempo frente
-   a arresto).
+5. La run termina al **agotarse el tiempo**, al **ser atrapado** por la IA de
+   seguridad o al **ganar**. No hay salida voluntaria (D-25, fin de run).
+6. Si pierdes, por el motivo que sea, te **arrestan** (D-40, arresto siempre): pierdes
+   todo lo de la run salvo el **monero** acumulado. Si además usaste la violencia, vas a
+   la cárcel (ver «Arresto y cárcel» más abajo).
 
 ```
   entrar ──► explorar piso ──► obtener datos ──► vender / comprar mejoras
@@ -26,6 +68,47 @@
                                    │
             fin: tiempo agotado · arrestado  ──►  monero conservado
 ```
+
+## Arresto y cárcel
+
+**[Base]** Perder la run, sea porque se agota el tiempo o porque te atrapan, termina
+siempre en arresto (D-40, arresto siempre). Hay dos desenlaces, según si el jugador ha
+usado la violencia física (D-37, violencia permitida) durante la run (D-38, cárcel y
+secuelas):
+
+| Desenlace | Cuándo | Lore | Consecuencia |
+|---|---|---|---|
+| **Arresto** | Pierde sin haber usado la violencia | Lo liberan por falta de pruebas, pero «todos sus bienes han sido requisados» | Pierde todo lo de la run salvo el monero (D-25, fin de run) |
+| **Cárcel** | Pierde habiendo usado la violencia | Lo encarcelan | Lo mismo, y además empieza la siguiente run con una **secuela** al azar |
+
+El lore del arresto explica por qué se pierde todo menos el monero: la policía requisa
+lo que lleva encima, pero no encuentra el monero.
+
+
+### Secuelas de la cárcel
+
+**[Base]** Las malas experiencias en la cárcel dejan un efecto negativo (*debuff*) al
+azar. Ejemplos fijados:
+
+| Secuela | Efecto |
+|---|---|
+| **Adicción** | Hay que consumir algún elemento durante las próximas runs. El jugador elige entre el efecto negativo de la abstinencia o el de la sustancia |
+| **Falta de confianza** | Menor capacidad de engaño |
+| **Lesión física** | Lentitud |
+
+**[Base]** **La duración depende del tipo de secuela** (D-41, duración por tipo). La
+duración concreta de cada una, y si se acumulan, está por decidir (P-25, duración de las
+secuelas).
+
+**[Base]** (D-39, añadidos aceptados):
+
+- La sustancia de la adicción se consigue dentro del edificio (la máquina de café, el
+  cajón de un directivo, un camello en el aparcamiento), lo que obliga a desviarse y
+  gastar tiempo. Una adicción al café sería la versión más fiel a la sátira.
+- Se puede quitar una secuela con monero (rehabilitación, fisioterapeuta, terapeuta), de
+  modo que compita con las mejoras permanentes.
+- Más secuelas posibles: paranoia (ves guardias que no existen), insomnio (el café rinde
+  menos), mala fama (los contactos de la dark web cobran más).
 
 ## Cómo se gana
 

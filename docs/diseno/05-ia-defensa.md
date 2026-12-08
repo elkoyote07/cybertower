@@ -126,7 +126,9 @@ y baja con el tiempo o con acciones de sigilo:
 
 **[Base]** Si te atrapan, te **arrestan**: la run termina y pierdes todo lo conseguido en
 ella salvo el monero acumulado (D-25, fin de run). Sólo pueden detenerte los guardias y
-el personal del SOC (D-31, detener o avisar).
+el personal del SOC (D-31, detener o avisar). Si has usado la violencia física durante la
+run, además de arrestarte te encarcelan y arrastras una secuela a la siguiente (D-38,
+cárcel y secuelas; ver [`02-run-y-progresion.md`](02-run-y-progresion.md#arresto-y-cárcel)).
 
 **[Propuesta]**: el arresto ocurre siempre en la dimensión física. En la virtual, ser
 detectado sube la alerta, corta la conexión o revoca credenciales, pero no acaba la run

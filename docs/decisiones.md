@@ -75,6 +75,27 @@ mirarlo.
 | D-35 | **Combate físico basado en el engaño** | P-15 (combate), en parte |
 | D-36 | **Minijuegos** para convertir acciones de hacking muy complejas o lentas en algo ameno. Ejemplo fijado: todo reto de crackeo (como el 4-way handshake de un Wi‑Fi) abre una partida de ajedrez contra **Mr. Hash**, que hay que ganar para obtener el crack | — |
 
+### Quinta ronda (2026-12-08)
+
+| Código | Decisión | Cierra |
+|---|---|---|
+| D-37 | **Se permite la violencia física** cuerpo a cuerpo | P-15 (violencia física), en parte |
+| D-38 | **Cárcel y secuelas**: si el jugador pierde habiendo usado la violencia, lo encarcelan y empieza la siguiente run con una secuela al azar (adicción, falta de confianza, lesión…). Si pierde sin violencia, lo liberan por falta de pruebas, pero le requisan todo salvo el monero | — |
+
+### Sexta ronda (2026-12-08)
+
+| Código | Decisión | Cierra |
+|---|---|---|
+| D-39 | **Se aceptan los añadidos sobre violencia y secuelas**: la violencia es rápida y ruidosa (quien la sufre o la ve da la alarma casi seguro) y el hacker no es un luchador; la sustancia de la adicción se consigue en el edificio (el café, la más satírica); las secuelas se pueden quitar con monero; más secuelas posibles (paranoia, insomnio, mala fama) | — |
+| D-40 | **Perder siempre acaba en arresto**, sea por tiempo o por captura; con violencia previa, en cárcel. Precisa D-25 (fin de run) y D-38 (cárcel y secuelas) | P-16 (tiempo frente a arresto) |
+| D-41 | **La duración de una secuela depende de su tipo**; las duraciones concretas, por decidir | P-25 (duración de las secuelas), en parte |
+
+### Séptima ronda (2026-12-08)
+
+| Código | Decisión | Cierra |
+|---|---|---|
+| D-42 | **Stats del personaje al azar en cada partida**. Una partida contiene varias runs | — |
+
 ## Preguntas abiertas
 
 ### Técnicas
@@ -95,8 +116,7 @@ mirarlo.
 | P-11 | **Interfaz de la dimensión virtual**: cómo se ve la terminal en primera persona, cuánto teclea el jugador y cuánto la IA asistente | [04 · Dimensiones](diseno/04-dimensiones.md) |
 | P-12 | **Cuerpo durante la conexión**: ¿queda expuesto en la dimensión física? | [04 · Dimensiones](diseno/04-dimensiones.md) |
 | P-13 | **Quién manda a los guardias**: ¿los dirige la IA de seguridad o van por libre? ¿Hay algo más que guardias y SOC (cámaras, cerraduras)? | [05 · IA de defensa](diseno/05-ia-defensa.md) |
-| P-15 | **Violencia física**: D-35 (combate por engaño) fija que el físico se basa «principalmente» en el engaño; ¿hay alguna forma de violencia, aunque sea mínima? | [07 · Combate y minijuegos](diseno/07-combate-y-minijuegos.md) |
-| P-16 | **Diferencia entre acabar por tiempo y por arresto**: si el arresto ya hace perder todo menos el monero, ¿qué se conserva al agotarse el tiempo? Si da lo mismo, el arresto no castiga más que el reloj | [02 · Run y progresión](diseno/02-run-y-progresion.md) |
+| P-15 | **Mecánicas de la violencia**: D-37 (violencia permitida) la permite; falta qué cuenta como violencia y cómo se juega el cuerpo a cuerpo en primera persona | [07 · Combate y minijuegos](diseno/07-combate-y-minijuegos.md) |
 | P-17 | **Qué son los «puntos» de la ingeniería social**: ¿confianza con cada NPC, una reputación general, otra cosa? | [06 · NPC y vida de oficina](diseno/06-npc.md) |
 | P-18 | **Cómo funcionan los contactos de la dark web**: se pagan con datos o con monero; si son mejoras de run o permanentes | [04 · Dimensiones](diseno/04-dimensiones.md) |
 | P-19 | **Cruces entre alarmas físicas y virtuales**: la casuística completa de qué dispara qué. Hay una matriz de partida | [05 · IA de defensa](diseno/05-ia-defensa.md) |
@@ -104,6 +124,9 @@ mirarlo.
 | P-21 | **Qué pasa al ganar**: qué recompensa da cada victoria, si se acaba la partida o se sigue jugando, y cómo se consigue que te contrate el grupo de hackers | [02 · Run y progresión](diseno/02-run-y-progresion.md) |
 | P-23 | **Perder un minijuego**: si se pierde contra Mr. Hash, ¿se puede reintentar, a qué coste (tiempo, alerta, datos)? | [07 · Combate y minijuegos](diseno/07-combate-y-minijuegos.md) |
 | P-24 | **Catálogo de minijuegos**: qué otras acciones técnicas tienen minijuego y cuál | [07 · Combate y minijuegos](diseno/07-combate-y-minijuegos.md) |
+| P-25 | **Duración de las secuelas**: D-41 (duración por tipo) fija que depende del tipo; falta la duración de cada una y si se acumulan | [02 · Run y progresión](diseno/02-run-y-progresion.md) |
+| P-26 | **Stats del personaje**: cuáles hay y en qué influyen | [02 · Run y progresión](diseno/02-run-y-progresion.md) |
+| P-27 | **Límites de la partida**: cuándo empieza y termina, y qué persiste dentro de ella y entre partidas (monero, aprendizaje de la IA, secuelas) | [02 · Run y progresión](diseno/02-run-y-progresion.md) |
 | P-22 | **Alcance del aprendizaje de la IA**: qué patrones aprende, cómo se le muestra al jugador y si se puede reiniciar | [05 · IA de defensa](diseno/05-ia-defensa.md) |
 
 ### Resueltas
@@ -115,3 +138,4 @@ mirarlo.
 | P-6 (tono y estética) | D-11 (sátira corporativa) y D-23 (estilo visual) |
 | P-7 (fin de run) | D-25 (tiempo o arresto) |
 | P-14 (alcance de la alerta) | D-33 (alarma por departamento) |
+| P-16 (tiempo frente a arresto) | D-40 (arresto siempre) |
