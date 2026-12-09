@@ -6,7 +6,7 @@ el repositorio es público y varias personas trabajan en él.
 
 ## Estado
 
-Fase de diseño, sin código ni motor elegido. Estado y siguiente paso en
+Fase de diseño, sin código. Motor: Godot 4, en primera persona. Tono: sátira corporativa. Estado y siguiente paso en
 [`docs/bitacora.md`](docs/bitacora.md); decisiones y preguntas abiertas en
 [`docs/decisiones.md`](docs/decisiones.md).
 

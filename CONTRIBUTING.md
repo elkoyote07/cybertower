@@ -41,5 +41,6 @@ Para evitar pisarse:
 
 ## Código
 
-Aún no hay código. Las normas de estilo, estructura de carpetas y pruebas se escribirán
-cuando se cierren P-1 (motor) y P-4 (idioma del proyecto).
+Aún no hay código. El motor es Godot 4 (D-21, motor). Las normas de estilo, estructura de
+carpetas y pruebas se escribirán cuando se cierre P-4 (idioma del proyecto) y empiece el
+primer prototipo.
